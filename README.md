@@ -95,3 +95,6 @@ If a feature compromises determinism, it does not belong here.
 
 ## License
 MIT
+## Status
+“This repository documents an architecture, not a finished product.”
+v1.0-architecture
